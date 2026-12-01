@@ -55,4 +55,4 @@ Chasing a perfect runway look, the Dress To Impress Script Gui auto-votes other 
 - **Application fails only in fullscreen mode** — Select windowed mode in the application's launch settings.
 - **0x80070013 Device is write protected** — Select a writable location for application data.
 - **Window controls clipped at startup** — Restore recommended display scaling in Windows Settings.
-     
+      
